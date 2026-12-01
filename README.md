@@ -34,7 +34,7 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
 </p>
 
@@ -75,16 +75,11 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Cristian-Nass&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0B0B1A&title_color=FF4D8D&icon_color=7F5AF0&text_color=C9C7E8" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cristian-Nass&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B0B1A&title_color=FF4D8D&text_color=C9C7E8" alt="Top languages" />
+  <img src="./assets/highlights.svg" width="100%" alt="15+ years on the web · 129 repositories · 1,275+ contributions · 5 UI frameworks" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Cristian-Nass&theme=tokyonight&hide_border=true&background=0B0B1A&ring=FF4D8D&fire=FFB547&currStreakLabel=FF4D8D" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cristian-Nass&bg_color=0B0B1A&color=C9C7E8&line=FF4D8D&point=FFB547&area=true&area_color=7F5AF0&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" />
 </p>
 
 ---
@@ -93,7 +88,7 @@
 
 <p align="center">
   <a href="https://github.com/Cristian-Nass/react-form-builder">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Cristian-Nass&repo=react-form-builder&theme=tokyonight&hide_border=true&bg_color=0B0B1A&title_color=FF4D8D&icon_color=7F5AF0&text_color=C9C7E8" alt="react-form-builder" />
+    <img src="./assets/project-react-form-builder.svg" width="80%" alt="react-form-builder: a React form builder with Material UI, React Hook Form and Zustand" />
   </a>
 </p>
 
