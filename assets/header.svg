@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B1A"/>
+      <stop offset="1" stop-color="#13102B"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2CB9FF"/>
+      <stop offset="0.35" stop-color="#7F5AF0"/>
+      <stop offset="0.7" stop-color="#FF4D8D"/>
+      <stop offset="1" stop-color="#FFB547"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7F5AF0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF4D8D"/>
+      <stop offset="1" stop-color="#FFB547" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- glowing colour blobs -->
+    <g filter="url(#blur)" opacity="0.85">
+      <circle cx="180" cy="80" r="140" fill="#7F5AF0">
+        <animate attributeName="cx" values="180;300;180" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="80;160;80" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1020" cy="260" r="150" fill="#FF4D8D">
+        <animate attributeName="cx" values="1020;880;1020" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="650" cy="-20" r="120" fill="#2CB9FF" opacity="0.7">
+        <animate attributeName="cx" values="650;760;650" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1100" cy="40" r="90" fill="#FFB547" opacity="0.6">
+        <animate attributeName="cy" values="40;100;40" dur="9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- code brackets -->
+    <g font-family="'Fira Code', 'JetBrains Mono', Consolas, monospace" font-weight="700" fill="#FFFFFF" fill-opacity="0.08">
+      <text x="60" y="250" font-size="160">&lt;/&gt;</text>
+      <text x="960" y="150" font-size="120">{ }</text>
+    </g>
+
+    <!-- text -->
+    <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
+      <text x="600" y="92" font-size="20" font-weight="600" fill="#C9C7E8" letter-spacing="6">HI, I'M</text>
+      <text x="600" y="168" font-size="76" font-weight="800" fill="url(#title)" letter-spacing="1">Cristian Nass</text>
+      <rect x="380" y="192" width="440" height="3" rx="1.5" fill="url(#line)"/>
+      <text x="600" y="234" font-size="26" font-weight="600" fill="#FFFFFF">Frontend Engineer  ·  React  ·  TypeScript  ·  Next.js</text>
+      <text x="600" y="274" font-size="18" fill="#A9A6C9">15+ years building fast, beautiful web apps  —  Uppsala, Sweden</text>
+    </g>
+
+    <!-- blinking cursor -->
+    <rect x="866" y="138" width="6" height="34" rx="2" fill="#FF4D8D">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
